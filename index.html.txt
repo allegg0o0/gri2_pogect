@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мемный сайт</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        .header {
+            background: #ff6600;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+        .nav {
+            background: #333;
+            padding: 10px;
+            margin: 20px 0;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            padding: 5px 10px;
+        }
+        .nav a:hover {
+            background: #ff6600;
+            border-radius: 5px;
+        }
+        .section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+        }
+        .meme-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .meme-card {
+            background: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 10px;
+            width: 300px;
+            text-align: center;
+        }
+        .meme-card img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        h2 {
+            color: #ff6600;
+        }
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: #333;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>😂 МЕМНЫЙ САЙТ 😂</h1>
+    <p>Самые смешные мемы в интернете!</p>
+</div>
+
+<div class="nav">
+    <a href="#glavnaya">🏠 Главная</a>
+    <a href="#treni">🔥 Тренды</a>
+    <a href="#zhivotnye">🐱 Животные</a>
+    <a href="#it">💻 Программисты</a>
+    <a href="#otnosheniya">💕 Отношения</a>
+    <a href="#random">🎲 Случайный мем</a>
+</div>
+
+<!-- Раздел: Главная -->
+<div id="glavnaya" class="section">
+    <h2>🏠 Главная лента</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/30b1gx.jpg" alt="Мем про кота">
+            <p><strong>Женщина кричит на кота</strong></p>
+            <p>❤️ 3421 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/26am.jpg" alt="Джек Воробей">
+            <p><strong>Джек Воробей грустит</strong></p>
+            <p>❤️ 1243 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/3si4.jpg" alt="Это фиаско">
+            <p><strong>Это фиаско, братан</strong></p>
+            <p>❤️ 987 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/3k48dc.jpg" alt="Грустный Киану">
+            <p><strong>Грустный Киану Ривз</strong></p>
+            <p>❤️ 1566 лайков</p>
+        </div>
+    </div>
+</div>
+
+<!-- Раздел: Тренды -->
+<div id="treni" class="section">
+    <h2>🔥 Трендовые мемы</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/9ehk6w.jpg" alt="Скелет">
+            <p><strong>Скелет: ожидание/реальность</strong></p>
+            <p>❤️ 5432 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/8z5kq0.jpg" alt="Покатушки">
+            <p><strong>Покатушки на кресле</strong></p>
+            <p>❤️ 3245 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/30d3g3.jpg" alt="Дрейк">
+            <p><strong>Дрейк доволен/не доволен</strong></p>
+            <p>❤️ 875 лайков</p>
+        </div>
+    </div>
+</div>
+
+<!-- Раздел: Животные -->
+<div id="zhivotnye" class="section">
+    <h2>🐱 Животные</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/8n5k3z.jpg" alt="Злой хомяк">
+            <p><strong>Злой хомяк</strong></p>
+            <p>❤️ 876 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/30b1gx.jpg" alt="Кот">
+            <p><strong>Кот на подоконнике</strong></p>
+            <p>❤️ 1432 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/3si4.jpg" alt="Пёс">
+            <p><strong>Пёс-инвестор</strong></p>
+            <p>❤️ 755 лайков</p>
+        </div>
+    </div>
+</div>
+
+<!-- Раздел: Программисты -->
+<div id="it" class="section">
+    <h2>💻 Мемы для программистов</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/3k48dc.jpg" alt="Это работает">
+            <p><strong>Это работает на моей машине</strong></p>
+            <p>❤️ 2341 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/30b1gx.jpg" alt="Объясняю баг">
+            <p><strong>Я объясняю баг заказчику</strong></p>
+            <p>❤️ 1678 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/8n0c62.jpg" alt="JS">
+            <p><strong>JavaScript: час работы</strong></p>
+            <p>❤️ 2987 лайков</p>
+        </div>
+    </div>
+</div>
+
+<!-- Раздел: Отношения -->
+<div id="otnosheniya" class="section">
+    <h2>💕 Мемы про отношения</h2>
+    <div class="meme-grid">
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/30d3g3.jpg" alt="Она меня не поняла">
+            <p><strong>Она меня не поняла</strong></p>
+            <p>❤️ 1123 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/26am.jpg" alt="Я и моя тень">
+            <p><strong>Я и моя тень</strong></p>
+            <p>❤️ 912 лайков</p>
+        </div>
+        <div class="meme-card">
+            <img src="https://i.imgflip.com/3si4.jpg" alt="Интроверты">
+            <p><strong>Разговор двух интровертов</strong></p>
+            <p>❤️ 1456 лайков</p>
+        </div>
+    </div>
+</div>
+
+<!-- Раздел: Случайный мем (простая ссылка) -->
+<div id="random" class="section">
+    <h2>🎲 Случайный мем</h2>
+    <p>Нажми на кнопку, чтобы увидеть случайный мем:</p>
+    <button onclick="window.location.reload();" style="background: #ff6600; color: white; padding: 10px 20px; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">
+        🎲 Показать случайный мем
+    </button>
+    <div style="margin-top: 20px;">
+        <img src="https://i.imgflip.com/9ehk6w.jpg" alt="Случайный мем" style="max-width: 100%; border-radius: 10px;">
+        <p><em>Вот ваш случайный мем на сегодня!</em></p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2024 Мемный сайт | Все мемы взяты из открытых источников | Смейтесь от души! 😂</p>
+</footer>
+
+</body>
+</html>
